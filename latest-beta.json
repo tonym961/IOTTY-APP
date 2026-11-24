@@ -1,6 +1,6 @@
 {
-  "version_code": 208,
-  "version_name": "0.12.192",
+  "version_code": 209,
+  "version_name": "0.12.193",
   "apk_url": "https://raw.githubusercontent.com/tonym961/IOTTY-APP/main/iotty-beta.apk",
-  "notes": "Dal telefono la chiamata si apre nell'app del centralino, col numero già pronto (anche su WhatsApp)."
+  "notes": "Lo Storico del magazzino adesso è il registro di tutta l'azienda: 9.738 righe dal 2023, con la ricerca in tutto il registro, il filtro per mese e anno, lo stato di ogni riga (OK, rientrato, garanzia) e il tasto che apre il ticket collegato. Prima si vedevano solo le 79 righe scritte da IOTTY."
 }
