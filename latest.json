@@ -1,6 +1,6 @@
 {
-  "version_code": 198,
-  "version_name": "0.12.182",
+  "version_code": 211,
+  "version_name": "0.12.195",
   "apk_url": "https://raw.githubusercontent.com/tonym961/IOTTY-APP/main/iotty-latest.apk",
-  "notes": "Fiscale: i registratori telematici con i dati dell'Agenzia, le verifiche periodiche col rapporto da compilare e i documenti — e la fotocamera della Home riconosce anche l'etichetta di un registratore. Dispositivi: il parco macchine del cliente, stato e toner. Note: adesso si scrivono anche dal telefono, con cartelle, cestino, ricerca, il widget «Nuova nota» per la schermata di casa, e gli allegati presi dal telefono (foto, PDF, documenti) — e dal cestino si rimette a posto anche un file, non solo una nota."
+  "notes": "Le novità dalla 0.12.183:\n• Centro Report: come è andato il periodo, con i clienti e i tecnici.\n• Magazzino: lo Storico è il registro di tutta l'azienda dal 2023, con la ricerca, il filtro per mese e anno, lo stato di ogni riga (OK, rientrato, garanzia) e il tasto che apre il ticket collegato.\n• Chiamare dalla chat: con WhatsApp (per primo, e scegli da quale numero), col cellulare o col centralino; dal telefono si apre l'app del centralino col numero già pronto.\n• Note: cercando un nome escono per prime le cartelle che si chiamano così, col percorso, e un tocco le apre. E dall'app si può fare una cartella «solo mia».\n• Widget: ognuno dei tre ha il suo nome e la sua anteprima, il tocco ti porta dentro la sezione, e il Promemoria vede anche il mese prossimo.\n• Ticket: i filtri sono tuoi, gli stessi del browser, «dal… al…» compreso.\n• Chat: i vocali diventano testo da leggere, in italiano.\n• Appuntamenti: ogni riga ha il suo tipo.\n• La notifica di un intervento apre l'intervento, non la Home."
 }
