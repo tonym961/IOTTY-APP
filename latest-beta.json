@@ -1,6 +1,6 @@
 {
-  "version_code": 212,
-  "version_name": "0.12.196",
+  "version_code": 213,
+  "version_name": "0.12.197",
   "apk_url": "https://raw.githubusercontent.com/tonym961/IOTTY-APP/main/iotty-beta.apk",
-  "notes": "Ticket: tocca un appuntamento per cambiarne giorno, inizio e fine al minuto; se ci sono più tecnici ti chiede se spostare tutti o uno solo, e chi. Preventivi iVi: i totali tornano giusti (erano sbagliati di dieci o cento volte)."
+  "notes": "Ticket: toccando un appuntamento con più tecnici scegli chi spostare (tutti sulla stessa ora, o solo alcuni), come «Modifica insieme» della SPA; «Sposta data/ora» come «Sposta» della SPA. La fine segue l'inizio, tasti di durata, avviso se l'orario è nel passato. iVi · Preventivi: prima la ragione sociale, grande e intera, poi l'oggetto."
 }
